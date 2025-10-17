@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ewatch S1 | Evora</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f5f5f5; color:#333; }
+    .navbar { display:flex; justify-content:space-between; align-items:center; padding:1rem 2rem; background:#fff; box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+    .navbar .logo { font-weight:bold; font-size:1.5rem; color:#000;}
+    .navbar nav a { margin-left:1rem; text-decoration:none; color:#333; font-weight:500;}
+    .navbar nav a.active { color:#007aff;}
+    .product-page { display:flex; flex-wrap:wrap; padding:2rem; background:#fff; margin:2rem auto; max-width:1200px; border-radius:12px; box-shadow:0 4px 10px rgba(0,0,0,0.05);}
+    .product-images { flex:1; min-width:300px; text-align:center;}
+    .product-images img { max-width:100%; border-radius:12px; margin-bottom:1rem; }
+    .thumbnails { display:flex; justify-content:center; gap:0.5rem; margin-bottom:1rem;}
+    .thumbnails img { width:60px; cursor:pointer; border:2px solid transparent; border-radius:8px;}
+    .thumbnails img.active { border-color:#007aff; }
+    .product-details { flex:1; min-width:300px; padding:1rem 2rem; display:flex; flex-direction:column; justify-content:center;}
+    .product-details h1 { font-size:2rem; margin-bottom:1rem; }
+    .price { font-size:1.5rem; font-weight:bold; color:#007aff; margin-bottom:1rem; }
+    .description { margin-bottom:1.5rem; line-height:1.6; }
+    .features { list-style:disc; padding-left:1.5rem; margin-bottom:1.5rem; }
+    .features li { margin-bottom:0.5rem; }
+    .options { margin-bottom:1.5rem; }
+    .options label { display:block; margin-bottom:0.5rem; font-weight:500; }
+    .options select { padding:0.5rem; font-size:1rem; border-radius:8px; border:1px solid #ccc; width:100%; max-width:200px;}
+    .btn { display:inline-block; padding:0.75rem 1.5rem; background:#007aff; color:#fff; text-decoration:none; font-weight:bold; border-radius:8px; transition:0.3s; text-align:center; margin-top:1rem;}
+    .btn:hover { background:#005bb5; }
+    footer { background:#222; color:#ccc; padding:2rem; font-size:0.9rem; }
+    footer a { color:#ccc; text-decoration:none; }
+    footer a:hover { text-decoration:underline; }
+    @media(max-width:768px){ .product-page { flex-direction:column; } .product-details { padding:1rem 0; } }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">Evora</div>
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="produits.html">Produits</a>
+      <a href="store.html" class="active">Store</a>
+      <a href="contact.html">Assistance</a>
+      <a href="login.html">Connexion</a>
+    </nav>
+  </header>
+
+  <!-- Product Section -->
+  <section class="product-page">
+    <div class="product-images">
+      <img id="mainImage" src="https://montreconnectee.co/wp-content/uploads/2024/06/Montre-Connectee-OptiTrack-FemFit-Gris.jpg" alt="Ewatch S1">
+      <div class="thumbnails">
+        <img src="https://montreconnectee.co/wp-content/uploads/2024/06/Montre-Connectee-OptiTrack-FemFit-Gris.jpg" class="active" data-color="gris">
+      </div>
+    </div>
+
+    <div class="product-details">
+      <h1>Ewatch S1</h1>
+      <p class="price" id="price">À partir de 69€ TTC</p>
+      <p class="description">
+        La Ewatch S1 combine design élégant et fonctionnalités avancées pour suivre votre santé et vos activités quotidiennes.
+      </p>
+
+      <h3>Description</h3>
+      La Ewatch S1 est une montre connectée élégante et performante, conçue pour accompagner votre quotidien et vos activités sportives. Elle offre un suivi précis de votre rythme cardiaque, de votre sommeil et de vos entraînements, tout en restant discrète et confortable à porter. Avec son design moderne et ses matériaux de qualité, elle résiste à l’eau et vous permet de rester connecté grâce aux notifications de votre smartphone. Autonomie longue durée, interface intuitive et fonctionnalités avancées font de la Ewatch S1 le compagnon idéal pour un mode de vie actif et connecté.
+
+      <h3>Caractéristiques :</h3>
+      <ul class="features">
+        <li>Suivi du rythme cardiaque</li>
+        <li>GPS intégré</li>
+        <li>compatibilité Apple & Android</li>
+        <li>Autonomie 48h+</li>
+        <li>Étanchéité IP68</li>
+      </ul>
+
+      <div class="options">
+        <label for="color">Couleur :</label>
+        <select id="colorSelect">
+          <option value="gris">Blanc</option>
+        </select>
+      </div>
+
+      <div class="options">
+        <label for="size">Taille du bracelet :</label>
+        <select id="sizeSelect">
+          <option value="petit">Standard</option>
+        </select>
+      </div>
+
+      <a href="paiement Ewatch S1.html" class="btn">Continuer</a>
+      <a href="#" class="btn">Ajouter au panier</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-column">
+        <h4>Produits</h4>
+        <ul>
+          <li><a href="produits.html">NeoBook Air</a></li>
+          <li><a href="produits.html">NeoPhone Pro</a></li>
+          <li><a href="produits.html">NeoWatch</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Boutique</h4>
+        <ul>
+          <li><a href="store.html">Store en ligne</a></li>
+          <li><a href="store.html">Accessoires</a></li>
+          <li><a href="store.html">Offres spéciales</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="contact.html">FAQ</a></li>
+          <li><a href="contact.html">Garantie & Réparations</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Entreprise</h4>
+        <ul>
+          <li><a href="#">À propos</a></li>
+          <li><a href="#">Carrières</a></li>
+          <li><a href="#">Presse</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Evora — Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Changement d'image principal avec les miniatures
+    const mainImage = document.getElementById('mainImage');
+    const thumbnails = document.querySelectorAll('.thumbnails img');
+    thumbnails.forEach(img => {
+      img.addEventListener('click', () => {
+        mainImage.src = img.src;
+        thumbnails.forEach(t => t.classList.remove('active'));
+        img.classList.add('active');
+        document.getElementById('colorSelect').value = img.dataset.color;
+      });
+    });
+
+    // Changement de l'image principal si l'utilisateur change la couleur dans le select
+    const colorSelect = document.getElementById('colorSelect');
+    colorSelect.addEventListener('change', () => {
+      const selectedColor = colorSelect.value;
+      const thumb = Array.from(thumbnails).find(t => t.dataset.color === selectedColor);
+      if(thumb){
+        mainImage.src = thumb.src;
+        thumbnails.forEach(t => t.classList.remove('active'));
+        thumb.classList.add('active');
+      }
+    });
+
+    // Exemple simple : mise à jour du prix selon la couleur (optionnel)
+    const priceEl = document.getElementById('price');
+    const priceMap = { gris:69, noir:75, rose:72 };
+    colorSelect.addEventListener('change', () => {
+      const color = colorSelect.value;
+      priceEl.textContent = "À partir de " + priceMap[color] + "€ TTC";
+    });
+  </script>
+</body>
+</html>
